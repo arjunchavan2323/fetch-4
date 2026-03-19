@@ -1,0 +1,15 @@
+.spinner{
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+    background-color: hotpink;
+    inset: 0;
+}
+
+
+body{
+    background-color: aqua;
+}
